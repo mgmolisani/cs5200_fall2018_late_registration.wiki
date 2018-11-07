@@ -16,7 +16,7 @@ In this application, we see a use case in hosting, scheduling, and setting up to
 2. Game
 3. Post
 
-# FIXME
+### Overall Design
 For our 3 human users in our domain, we chose Player, Coach and Manager. A User is a base class with contact information and information to sign into the application. Player, Coach, and Manager all extend User and have different privileges in our domain. Players can play on Teams, which are lead by Coaches. Games are managed by a Manager and Teams compete in different Games. Players can also endorse each other. Coaches invite players to Teams. Managers also approve Coaches to create Teams. Teams will have a Team page and Games will have a Game page, of which Users can write TeamPosts and GamePosts to, respectively (both inherit from Post). 
 
 ### User Goals
