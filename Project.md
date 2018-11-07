@@ -1,8 +1,6 @@
 ## Problem Statement:
 
-# #FIXME: build out this section a bit more
-
-In this application, we see a use case in hosting, scheduling, and setting up tournaments for players to compete in their favorite sports. 
+Tournaments are large events where multiple teams come from all over to compete against one another. It is a great way to meet new opponents, play in off-seasons, and bond with a team. There are many moving parts in scheduling a tournament due to all the different teams that can participate and all the games that can go on at once. To make scheduling of tournaments easier, we are proposing an application which can be used for hosting, scheduling, and setting up tournaments for players to compete in their favorite sports. We plan to implement this in the following ways. 
 
 ## Project Description:
 
