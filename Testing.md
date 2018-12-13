@@ -36,20 +36,34 @@ A user related to a domain object, e.g., a user bookmarks their favorite book, a
 
 A domain object related to another domain object, e.g., add a song to a playlist, an order that contains several products, a recipe that contains several ingredients, etc:
 
-TODO
+1. Go to main menu by clicking on the left-hand corner titled "CS5200 Final Project - Late Registration"
+2. Select predefined user `charlie` or register your own user credentials and select as user type Coach.
+3. Click on the Games tab and you will be able to add Teams to Games.
 
 An admin creates a user:
 
-TODO
+1. Go to main menu by clicking on the left-hand corner titled "CS5200 Final Project - Late Registration"
+2. Select predefined user `admin` or register your own user credentials and select as user type Admin.
+3. Click on the Users tab and you will be able to press a button "Create New User" which will create a new user with default values and show you at the end of the list.
+4. The Admin may choose to Edit the cooresponding user and change its values to a more desireable outcome.
 
 An admin lists all users:
 
-TODO
+1. Go to main menu by clicking on the left-hand corner titled "CS5200 Final Project - Late Registration"
+2. Select predefined user `admin` or register your own user credentials and select as user type Admin.
+3. Click on the Users tab and you will be able to view all users broken up by Players, Coaches, Managers, Administrators, and All Users.
+
 
 An admin edits/updates a particular user:
 
-TODO
+1. Go to main menu by clicking on the left-hand corner titled "CS5200 Final Project - Late Registration"
+2. Select predefined user `admin` or register your own user credentials and select as user type Admin.
+3. Click on the Users tab and you will be able to view all users in the system.
+4. The Admin may choose to Edit any of these users by selecting the "Enter edit mode" button in the User card panel.
 
 An admin removes a user:
 
-TODO
+1. Go to main menu by clicking on the left-hand corner titled "CS5200 Final Project - Late Registration"
+2. Select predefined user `admin` or register your own user credentials and select as user type Admin.
+3. Click on the Users tab and you will be able to view all users in the system.
+4. The Admin may choose to Delete any of these users by selecting the "Delete" button in the User card panel.
